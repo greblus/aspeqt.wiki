@@ -24,7 +24,7 @@ started first time.
 Previous version with ftd2xx Java driver is still available here: 
 https://github.com/greblus/aspeqt/tree/ftd2xx.
 
-## # What doesn't work yet?
+## What doesn't work yet?
 
 - Loading atr files stalls occassionally in DSR handshaking mode.
   Haven't noticed it in SOFT mode. Hopefully Will fix it soon.
