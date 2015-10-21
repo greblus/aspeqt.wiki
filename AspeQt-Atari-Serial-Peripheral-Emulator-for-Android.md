@@ -1,9 +1,9 @@
 **AspeQt for Android** was tested and works on all my devices running 
 KitKat (4.4.2) and JellyBean (4.2.2).
 
-* I've decided to remove support for Prolific PL2303, therefore 
-  converters based on FT232 chips are not only recommended, but required 
-  to use this software.
+* I've decided to remove support for Prolific PL2303 (may work on it in the 
+  future versions if someone will ask for it) therefore converters based 
+  on FT232 chips are not only recommended, but required to use this software.
 
 * I've added an initial implementation of software command frame
   detection which should work with anything @19200bps and is also
