@@ -54,7 +54,7 @@ All releases (including previous ones) are available [here](https://github.com/g
    Speed greatly depends on your CPU possibilities and I/O performance:
    https://www.youtube.com/watch?v=-w4mppTym1I
 
-[##Videos of AspeQt on Android](https://www.youtube.com/watch?v=xw8QZHCt5BY&list=PL_0_k9JuZLPiox8zAklF3qvG3SbsZ08g8
+[Videos of AspeQt on Android](https://www.youtube.com/watch?v=xw8QZHCt5BY&list=PL_0_k9JuZLPiox8zAklF3qvG3SbsZ08g8
 )
 
 ## Summary
