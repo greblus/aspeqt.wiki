@@ -27,7 +27,7 @@ Previous version with ftd2xx Java driver is still available [here.](https://gith
 All releases (including previous ones) are available [here](https://github.com/greblus/aspeqt/releases).
 
 **Lastest compiled apk is always [here](https://github.com/greblus/aspeqt/raw/android/android/apk/aspeqt.apk
-). It's the same apk as in Google Play Store.**
+). It's the same apk as in the Google Play Store.**
 
 ## What doesn't work yet?
 
