@@ -19,8 +19,7 @@ This software was tested and works for me on KitKat and JellyBean.
 **SOFT command frame detection is now set as default method when AspeQt is 
 started first time.**
 
-Previous version with ftd2xx Java driver is still available here: 
-https://github.com/greblus/aspeqt/tree/ftd2xx.
+Previous version with ftd2xx Java driver is still available [here.](https://github.com/greblus/aspeqt/tree/ftd2xx)
 
 ## Downloads
 
