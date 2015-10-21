@@ -1,4 +1,4 @@
-![AspeQt](https://lh3.googleusercontent.com/jdyF3W2RP7jZV3VXT7YsEWWhN6NXSbL9SSIjXagOKlCwUBAr72WXzvV_8zmoFycrQARm=h310)
+![AspeQt](https://lh3.googleusercontent.com/jdyF3W2RP7jZV3VXT7YsEWWhN6NXSbL9SSIjXagOKlCwUBAr72WXzvV_8zmoFycrQARm=h310)  
 **AspeQt for Android** was tested and works on all my devices running 
 KitKat (4.4.2) and JellyBean (4.2.2).
 
