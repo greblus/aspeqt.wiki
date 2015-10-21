@@ -5,11 +5,9 @@ https://github.com/greblus/usb-serial-for-android
 
 This software was tested and works for me on KitKat and JellyBean. 
 
-I've decided to remove support for Prolific PL2303, therefore 
-converters based on FT232 chips are not only recommended, but required 
-to use this software.
-
-https://github.com/greblus/aspeqt/raw/android/android/apk/aspeqt.apk
+* I've decided to remove support for Prolific PL2303, therefore 
+  converters based on FT232 chips are not only recommended, but required 
+  to use this software.
 
 * I've added an initial implementation of software command frame
   detection which should work with anything @19200bps and is also
@@ -18,8 +16,8 @@ https://github.com/greblus/aspeqt/raw/android/android/apk/aspeqt.apk
 
 * Try it also with "use high speed executable loader" option turned on ;)
 
-SOFT command frame detection is now set as default method when AspeQt is 
-started first time. 
+**SOFT command frame detection is now set as default method when AspeQt is 
+started first time.**
 
 Previous version with ftd2xx Java driver is still available here: 
 https://github.com/greblus/aspeqt/tree/ftd2xx.
