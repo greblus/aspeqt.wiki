@@ -44,7 +44,7 @@ All releases (including previous ones) are available [here](https://github.com/g
 4. I've tested it on Lark FreeMe 8" Android 4.2.2 tablet, Kazam 345 and Kazam Tornado
    phones with KitKat 4.4 (should work on anything from 3.1 up)
 5. **No root necessary.**
-6. **No drivers necessary**. ([usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) java driver is in the package. 
+6. **No drivers necessary**. [usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) java driver is in the package. 
 7. After you connect the SIO2PC-USB to your Android device it'll automatically launch AspeQt. If you have SIO2PC-USB from Lotharek, select SOFT or DSR flow control method and set speed to 19200bps first, to see if it works at all. Feel free to experiment with higher speeds and Pokey divisors (HiSpeed OS, SDX or Qmeg is required for fast SIO routines). 
 
 Speed greatly depends on your CPU possibilities and I/O performance:
