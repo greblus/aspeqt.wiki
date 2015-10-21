@@ -1,7 +1,5 @@
 In this port I'm using slightly modified and absolutely great 
-usb-serial-for-android driver:
-
-https://github.com/greblus/usb-serial-for-android
+[usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) driver.
 
 This software was tested and works for me on KitKat and JellyBean. 
 
@@ -23,9 +21,7 @@ Previous version with ftd2xx Java driver is still available [here.](https://gith
 
 ## Downloads
 
-**AspeQt is available through Google Play Store:**
-
-https://play.google.com/store/search?q=aspeqt
+**AspeQt is available through [Google Play Store](https://play.google.com/store/search?q=aspeqt)**
 
 **The releases are available here:**
 
