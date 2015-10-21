@@ -1,4 +1,3 @@
-![AspeQt](https://lh3.googleusercontent.com/jdyF3W2RP7jZV3VXT7YsEWWhN6NXSbL9SSIjXagOKlCwUBAr72WXzvV_8zmoFycrQARm=h310)  
 **AspeQt for Android** was tested and works on all my devices running 
 KitKat (4.4.2) and JellyBean (4.2.2).
 
@@ -12,6 +11,10 @@ KitKat (4.4.2) and JellyBean (4.2.2).
   set eg. to 6. 
 
 * Try it also with "use high speed executable loader" option turned on ;)
+
+<p align="center">
+<img src="https://lh3.googleusercontent.com/jdyF3W2RP7jZV3VXT7YsEWWhN6NXSbL9SSIjXagOKlCwUBAr72WXzvV_8zmoFycrQARm=h310">
+</p> 
 
 In this port I'm using slightly modified and absolutely great 
 [usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) driver.
