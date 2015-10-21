@@ -1,7 +1,5 @@
-In this port I'm using slightly modified and absolutely great 
-[usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) driver.
-
-This software was tested and works for me on KitKat and JellyBean. 
+**AspeQt for Android** was tested and works on all my devices running 
+KitKat and JellyBean Android versions.
 
 * I've decided to remove support for Prolific PL2303, therefore 
   converters based on FT232 chips are not only recommended, but required 
@@ -13,6 +11,9 @@ This software was tested and works for me on KitKat and JellyBean.
   set eg. to 6. 
 
 * Try it also with "use high speed executable loader" option turned on ;)
+
+In this port I'm using slightly modified and absolutely great 
+[usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) driver.
 
 **SOFT command frame detection is now set as default method when AspeQt is 
 started first time.**
