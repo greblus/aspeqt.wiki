@@ -1,5 +1,5 @@
 **AspeQt for Android** was tested and works on all my devices running 
-KitKat and JellyBean Android versions.
+KitKat (4.4.2) and JellyBean (4.2.2).
 
 * I've decided to remove support for Prolific PL2303, therefore 
   converters based on FT232 chips are not only recommended, but required 
