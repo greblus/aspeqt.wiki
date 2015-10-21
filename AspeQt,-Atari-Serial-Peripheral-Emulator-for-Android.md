@@ -29,7 +29,7 @@ https://github.com/greblus/aspeqt/tree/ftd2xx.
 - Loading atr files stalls occassionally in DSR handshaking mode.
   Haven't noticed it in SOFT mode. Hopefully Will fix it soon.
 
-# What's necessary to use it:
+## What's necessary to use it:
 
 1. Android device with USB Host Support.
    Check USB Host Support with this tool:
@@ -57,18 +57,18 @@ https://github.com/greblus/aspeqt/tree/ftd2xx.
    Speed greatly depends on your CPU possibilities and I/O performance:
    https://www.youtube.com/watch?v=-w4mppTym1I
 
-# Videos of AspeQt on Android:
+## Videos of AspeQt on Android:
 
 https://www.youtube.com/watch?v=xw8QZHCt5BY&list=PL_0_k9JuZLPiox8zAklF3qvG3SbsZ08g8
 
-# Summary
+## Summary
 
 AspeQt emulates Atari SIO peripherals when connected to an Atari 8-bit computer with 
 an SIO2PC cable. In that respect it's similar to programs like APE and Atari810. 
 The main difference is that it's free (unlike APE) and it's cross-platform (unlike 
 Atari810 and APE).
 
-# License (see license.txt file for more details)
+## License (see license.txt file for more details)
 
 Original code up to version 0.6.0 Copyright 2009 by Fatih Aygün. 
 Updates since v0.6.0 Copyright 2012 by Ray Ataergin.
@@ -98,7 +98,7 @@ Used in this package under Freeware License.
 Simple Filedialog for Android:
 http://www.scorchworks.com/Blog/simple-file-dialog-for-android-applications/
 
-# Contact concerning this Android port:
+## Contact concerning this Android port:
 
 Wiktor Grebla: greblus@gmail.com
 For SIO2PC-USB hardware purchase visit: 
