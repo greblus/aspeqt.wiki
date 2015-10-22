@@ -41,7 +41,7 @@ All releases (including previous ones) are available [here](https://github.com/g
 ## What's necessary to use it:
 
 1. Android device with USB Host Support.
-   Check USB Host Support with this tool [USB Host Diagnostics](https://play.google.com/store/apps/details?id=eu.chainfire.usbhostdiagnostics).
+   Check USB Host Support with [this tool](https://play.google.com/store/apps/details?id=eu.chainfire.usbhostdiagnostics).
 2. OTG cable.
 3. Sio2PC-USB converter. I recommend [this one made by Lotharek](http://lotharek.pl/product.php?pid=98
 ). 
