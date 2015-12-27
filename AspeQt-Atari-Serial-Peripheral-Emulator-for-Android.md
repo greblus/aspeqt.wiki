@@ -54,7 +54,7 @@ And of course all apk files which were uploaded to android/apk can be found in t
 
 Speed greatly depends on your CPU possibilities and I/O performance, but Pokey divisor 6 works nicely on double core 1.2GHz RK3066.
 
-[Videos of AspeQt on Android](https://www.youtube.com/watch?v=xw8QZHCt5BY&list=PL_0_k9JuZLPiox8zAklF3qvG3SbsZ08g8
+[Videos of AspeQt on Android](https://www.youtube.com/playlist?list=PL_0_k9JuZLPiox8zAklF3qvG3SbsZ08g8
 )
 
 ## Summary
