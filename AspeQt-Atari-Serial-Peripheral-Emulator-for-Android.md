@@ -46,9 +46,8 @@ And of course all apk files which were uploaded to android/apk can be found in t
 2. OTG cable.
 3. Sio2PC-USB converter. I recommend [this one made by Lotharek](http://lotharek.pl/product.php?pid=98
 ). 
-4. I've tested it on Lark FreeMe 8" Android 4.2.2 tablet, Kazam 345 & Kazam Tornado
-   phones with KitKat 4.4, Lenovo Tab 2 A10-70L and Lenovo Tab 2 A7 tablets with Lollipop 5.0.1 but it should 
-   work on anything starting from 3.1.
+4. AspeQt for Android should work on anything starting from 3.1. I've tested it on Lark FreeMe 8" Android 4.2.2 tablet, 
+   Kazam 345 & Kazam Tornado phones with KitKat 4.4, Lenovo Tab 2 A10-70L and Lenovo Tab 2 A7 tablets with Lollipop 5.0.1 
 5. **No root necessary.**
 6. **No drivers necessary**. [usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) java driver is in the package. 
 7. After you connect the SIO2PC-USB to your Android device it'll automatically launch AspeQt. If you have SIO2PC-USB from Lotharek, select SOFT or DSR flow control method and set speed to 19200bps first, to see if it works at all. Feel free to experiment with higher speeds and Pokey divisors (HiSpeed OS, SDX or Qmeg is required for fast SIO routines). 
