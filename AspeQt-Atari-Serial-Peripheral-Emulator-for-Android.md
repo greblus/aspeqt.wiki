@@ -8,7 +8,7 @@ Lollipop (5.0.1), KitKat (4.4.2) and JellyBean (4.2.2).
 * I've added an initial implementation of software command frame
   detection which should work with anything @19200bps and is also
   behaving very nicely with non-standard speeds and Pokey divisor 
-  set eg. to 6. 
+  set eg. to 6 or 5.
 
 * Try it also with "use high speed executable loader" option turned on ;)
 
