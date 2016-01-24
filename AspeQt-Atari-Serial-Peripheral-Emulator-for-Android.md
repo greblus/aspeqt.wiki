@@ -57,7 +57,7 @@ And of course all apk files which were uploaded to android/apk can be found in t
 
 https://github.com/greblus/aspeqt/tree/android/%24bootpic
 
-This way, all xex files, e.g. just downloaded from the internet on your mobile or tablet) to some mounted folder eg. Download/Atari can be nicely loaded in high speed using MyPicoDos. All you have to do is to boot your Atari from this folder. 
+This way all xex files, e.g. just downloaded from the internet on your mobile or tablet) to some mounted folder eg. Download/Atari can be nicely loaded in high speed using MyPicoDos. All you have to do is to boot your Atari from this folder. 
 
 Speed greatly depends on your CPU possibilities and I/O performance, but Pokey divisor 6 works nicely on dual core 1.2GHz RK3066.
 
