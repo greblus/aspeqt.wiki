@@ -1,14 +1,13 @@
 **AspeQt for Android** was tested and works on all my devices running 
 Lollipop (5.0.1), KitKat (4.4.2) and JellyBean (4.2.2).
 
-* I've decided to remove support for Prolific PL2303 (may work on it in the 
+* I decided to remove support for Prolific PL2303 (may work on it in the 
   future versions if someone will ask for it) therefore converters based 
   on FT232 chips are not only recommended, but required to use this software.
 
-* I've added an initial implementation of software command frame
-  detection which should work with anything @19200bps and is also
-  behaving very nicely with non-standard speeds and Pokey divisor 
-  set eg. to 6 or 5.
+* Software command frame detection (SOFT - default handshake method) should 
+  work with anything @19200bps and is also behaving very nicely with non-standard 
+  speeds and Pokey divisor set eg. to 6 or 5.
 
 * Try it also with "use high speed executable loader" option turned on ;)
 
@@ -80,23 +79,15 @@ Android port of aspeqt-1.0.0.Preview_6 by Wiktor Grebla.
 You can freely copy, use, modify and distribute it under the GPL 2.0
 license. Please see license.txt for details.
 
-Qt libraries: Copyright by The Qt Company. Used in this package under LGPL 2.0 license.
+Qt libraries: Copyright by The Qt Company. 
 
 usb-serial-for-Android with support for FTDI chips is based on this project: 
 https://github.com/mik3y/usb-serial-for-android
 
-Silk Icons: Copyright by Mark James (famfamfam.com).
-Used in this package under Creative Commons Attribution 3.0 license.
+Tango Icons:
+http://tango.freedesktop.org/Tango_Icon_Library
 
-Additional Icons by Oxygen Team. Used in this package under Creative Commons 
-Attribution-ShareAlike 3.0 license.
-
-AtariSIO Linux kernel module and high speed code used in the EXE loader.
-Copyright Matthias Reichl <hias@horus.com>. Used in this package under GPL 2.0 
-license.
-
-Atascii Fonts by Mark Simonson (http://members.bitstream.net/~marksim/atarimac).
-Used in this package under Freeware License.
+High speed code used in the EXE loader was written by Matthias Reichl <hias@horus.com>. 
 
 Simple Filedialog for Android:
 http://www.scorchworks.com/Blog/simple-file-dialog-for-android-applications/
