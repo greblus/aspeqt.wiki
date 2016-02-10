@@ -12,7 +12,7 @@ Lollipop (5.0.1), KitKat (4.4.2) and JellyBean (4.2.2).
 * Try it also with "use high speed executable loader" option turned on ;)
 
 <p align="center">
-<https://greblus.files.wordpress.com/2016/02/aspeqt.png?w=630>
+![](https://greblus.files.wordpress.com/2016/02/aspeqt.png?w=630)
 </p> 
 
 In this port I'm using slightly modified and absolutely great 
