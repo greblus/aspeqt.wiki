@@ -10,9 +10,9 @@ Lollipop (5.0.1), KitKat (4.4.2) and JellyBean (4.2.2).
   speeds and Pokey divisor set eg. to 6 or 5.
 
 * Try it also with "use high speed executable loader" option turned on ;)
-<p align="center">
+
 ![AspeQt on Lenovo Tab2 A7](https://greblus.files.wordpress.com/2016/02/aspeqt.png?w=630)
-</p>
+
 In this port I'm using slightly modified and absolutely great 
 [usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) driver.
 
