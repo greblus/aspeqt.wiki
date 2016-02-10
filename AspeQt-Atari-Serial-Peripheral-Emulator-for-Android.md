@@ -12,7 +12,7 @@ Lollipop (5.0.1), KitKat (4.4.2) and JellyBean (4.2.2).
 * Try it also with "use high speed executable loader" option turned on ;)
 
 <p align="center">
-<img src="https://lh3.googleusercontent.com/jdyF3W2RP7jZV3VXT7YsEWWhN6NXSbL9SSIjXagOKlCwUBAr72WXzvV_8zmoFycrQARm=h310">
+<https://lh3.googleusercontent.com/wczUY6BYIF9sQRKcsjA4JERWnUDzq9ytFzXYx39sNjFzPqSUG57BJc-Ykkxi0o3Za-aI=h310>
 </p> 
 
 In this port I'm using slightly modified and absolutely great 
