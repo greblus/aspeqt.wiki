@@ -7,7 +7,7 @@ Lollipop (5.0.1), KitKat (4.4.2) and JellyBean (4.2.2).
 
 * Software command frame detection (SOFT - default handshake method) should 
   work with anything @19200bps and is also behaving very nicely with non-standard 
-  speeds and Pokey divisor set eg. to 6 or 5.
+  speeds and Pokey divisor set eg. to 0 or 1 (SOFT mode works faster).
 
 * Try it also with "use high speed executable loader" option turned on ;)
 
@@ -30,11 +30,6 @@ All releases (including previous ones) are available [here](https://github.com/g
 **Lastest compiled apk is always [here](https://github.com/greblus/aspeqt/raw/android/android/apk/aspeqt.apk
 ).**
 And of course all apk files which were uploaded to android/apk can be found in the repo (there is a "Browse Files" button which will show you a snapshot of the repository at a time of the particular commit).
-
-## What doesn't work yet?
-
-- Loading atr files stalls occassionally in DSR handshaking mode.
-  Haven't noticed it in SOFT mode. Hopefully Will fix it soon.
 
 ## What's necessary to use it:
 
