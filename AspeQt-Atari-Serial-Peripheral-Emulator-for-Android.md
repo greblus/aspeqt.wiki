@@ -48,7 +48,7 @@ And of course all apk files which were uploaded to android/apk can be found in t
 
 https://github.com/greblus/aspeqt/tree/android/%24bootpic
 
-This way all xex files, e.g. just downloaded from the internet on your mobile or tablet) to some mounted folder eg. Download/Atari can be nicely loaded in high speed using MyPicoDos. All you have to do is to boot your Atari from this folder. 
+This way all xex files, e.g. just downloaded from the internet to mounted folder eg. Download/Atari can be nicely loaded in high speed using MyPicoDos. All you have to do is to boot your Atari from this folder. 
 
 [Videos of AspeQt on Android](https://www.youtube.com/watch?v=GEkwZM_Cr_M&list=PL_0_k9JuZLPiox8zAklF3qvG3SbsZ08g8
 )
