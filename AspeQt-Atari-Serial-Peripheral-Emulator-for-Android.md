@@ -67,6 +67,7 @@ Tango Icons:
 http://tango.freedesktop.org/Tango_Icon_Library
 
 High speed code used in the EXE loader was written by Matthias Reichl. 
+http://www.horus.com/~hias/atari/
 
 Simple Filedialog for Android:
 http://www.scorchworks.com/Blog/simple-file-dialog-for-android-applications/
