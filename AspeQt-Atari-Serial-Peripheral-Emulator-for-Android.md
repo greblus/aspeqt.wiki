@@ -66,15 +66,19 @@ https://github.com/mik3y/usb-serial-for-android
 Tango Icons:
 http://tango.freedesktop.org/Tango_Icon_Library
 
-High speed code used in the EXE loader was written by Matthias Reichl <hias@horus.com>. 
+High speed code used in the EXE loader was written by Matthias Reichl. 
 
 Simple Filedialog for Android:
 http://www.scorchworks.com/Blog/simple-file-dialog-for-android-applications/
 
-## Contact concerning this Android port:
+Animated cassette tape by Michael Bozgounov.
+https://dribbble.com/shots/147212-Tape-Cassette-Rotating
 
+PCLINK by TheMontezuma.
+https://github.com/TheMontezuma/RespeQt
+
+## Contact concerning this Android port:
 Wiktor Grebla: greblus@gmail.com   
 
 ## SIO2PC-USB adapters:
-
 For SIO2PC-USB hardware purchase visit: www.lotharek.pl or:  http://www.atari8warez.com/
