@@ -1,9 +1,9 @@
-**AspeQt for Android** was tested and works on all my devices running 
-Lollipop (5.0.1), KitKat (4.4.2) and JellyBean (4.2.2).
+**AspeQt for Android** 
 
-* I decided to remove support for Prolific PL2303 (may work on it in the 
-  future versions if someone will ask for it) therefore converters based 
-  on FT232 chips are not only recommended, but required to use this software.
+AspeQt emulates Atari SIO peripherals when connected to an Atari 8-bit computer with 
+an SIO2PC cable. In that respect it's similar to programs like APE and Atari810. 
+The main difference is that it's free (unlike APE) and it's cross-platform (unlike 
+Atari810 and APE).
 
 * Software command frame detection (SOFT - default handshake method) should 
   work with anything @19200bps and is also behaving very nicely with non-standard 
@@ -27,7 +27,7 @@ Previous version with ftd2xx Java driver is still available [here.](https://gith
 
 All releases (including previous ones) are available [here](https://github.com/greblus/aspeqt/releases).
 
-**Lastest compiled apk is always [here](https://github.com/greblus/aspeqt/raw/android/android/apk/aspeqt.apk
+**Latest compiled apk is always [here](https://github.com/greblus/aspeqt/raw/android/android/apk/aspeqt.apk
 ).**
 And of course all apk files which were uploaded to android/apk can be found in the repo (there is a "Browse Files" button which will show you a snapshot of the repository at a time of the particular commit).
 
@@ -44,21 +44,11 @@ And of course all apk files which were uploaded to android/apk can be found in t
 6. **No drivers necessary**. [usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) java driver is in the package. 
 7. When you connect SIO2PC-USB to your Android device it'll automatically launch AspeQt. If you have SIO2PC-USB from Lotharek, select SOFT or DSR flow control method and set speed to 19200bps first, to see if it works at all. Feel free to experiment with higher speeds and Pokey divisors (HiSpeed OS, SDX or Qmeg is required for fast SIO routines). 
 
-**Alternatively (on an unmodified Atari) it's enough to mount the folder with xex files and copy these two files: $boot.bin and picodos.sys which can be dowloaded from here**: 
+**Alternatively, on an unmodified Atari it's enough to mount a folder with your xex files and copy there these two files: $boot.bin and picodos.sys which can be dowloaded from here**: 
 
 https://github.com/greblus/aspeqt/tree/android/%24bootpic
 
-This way all xex files, e.g. just downloaded from the internet to mounted folder eg. Download/Atari can be nicely loaded in high speed using MyPicoDos. All you have to do is to boot your Atari from this folder. 
-
-[Videos of AspeQt on Android](https://www.youtube.com/watch?v=GEkwZM_Cr_M&list=PL_0_k9JuZLPiox8zAklF3qvG3SbsZ08g8
-)
-
-## Summary
-
-AspeQt emulates Atari SIO peripherals when connected to an Atari 8-bit computer with 
-an SIO2PC cable. In that respect it's similar to programs like APE and Atari810. 
-The main difference is that it's free (unlike APE) and it's cross-platform (unlike 
-Atari810 and APE).
+This way all xex files, e.g. just downloaded from the internet will be loaded in high speed using MyPicoDos' fast SIO routines. All you have to do is to boot your Atari from this folder. 
 
 ## License (see license.txt file for more details)
 
