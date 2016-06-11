@@ -1,4 +1,3 @@
-**AspeQt for Android** 
 
 AspeQt emulates Atari SIO peripherals when connected to an Atari 8-bit computer with 
 an SIO2PC cable. In that respect it's similar to programs like APE and Atari810. 
