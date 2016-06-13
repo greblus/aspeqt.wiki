@@ -1,8 +1,6 @@
 
 AspeQt emulates Atari SIO peripherals when connected to an Atari 8-bit computer with 
 an SIO2PC cable. In that respect it's similar to programs like APE and Atari810. 
-The main difference is that it's free (unlike APE) and it's cross-platform (unlike 
-Atari810 and APE).
 
 * Software command frame detection (SOFT - default handshake method) should 
   work with anything @19200bps and is also behaving very nicely with non-standard 
