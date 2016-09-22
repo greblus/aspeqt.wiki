@@ -102,6 +102,6 @@ https://github.com/TheMontezuma/RespeQt
 ## Contact concerning this Android port:
 Wiktor Grebla: greblus@gmail.com   
 
-## SIO2PC-USB adapters:
+## Where to get the adapters:
 For SIO2PC-USB hardware purchase visit: www.lotharek.pl or:  http://www.atari8warez.com/
 For SIO2BT please refer to [SIO2BT ordering thread on AtariAge](http://atariage.com/forums/topic/241984-sio2bt-ordering-thread/) or build your own.
