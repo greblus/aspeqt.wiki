@@ -8,7 +8,7 @@ majority of modern mobile devices.
 ##SIO2PC-USB 
 
 * Software command frame detection (SOFT - default handshake method) should 
-  work with anything @19200bps and is also behaving very nicely with non-standard 
+  work with anything @19200bps and is also [behaving very nicely](http://atariage.com/forums/topic/240212-aspeqt-for-android-beta/page-4#) with non-standard 
   speeds and Pokey divisor set eg. to 0 or 1 (SOFT mode works faster).
 
 * Try it also with "use high speed executable loader" option turned on ;)
