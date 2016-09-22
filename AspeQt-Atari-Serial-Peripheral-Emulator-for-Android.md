@@ -28,14 +28,14 @@ Previous version with ftd2xx Java driver is still available [here.](https://gith
 My favourite SIO2BT devices are available from [Marcin "The Montezuma" Sochacki](https://www.facebook.com/Sio2bt/)
 but you can build your own following [this simple diagram](http://atarionline.pl/cn/data/upimages/bluetooth_03.jpg).
 
+**U1MB with latest (September 2016) [PBI BIOS](http://atari8.co.uk/firmware/) supports higher baudrates, up to 56700 bps.**
+
 Perform pairing of your Android device with SIO2BT dongle and make sure that the name of your device is SIO2BTsomething,
 because AspeQt will connect to the first device which name starts with SIO2BT.
 
 Speed can be configured with [BTCONFIG](http://www.mr-atari.com/MyBIOS/BTCONFIG.XEX) by Mr Atari, or
 [BTCFG](http://atariage.com/forums/index.php?app=core&module=attach&section=attach&attach_id=468608) by FJC.
 SIO2BT requires a special loader or modified OS with increased ACK timeout.
-
-**U1MB with latest (September 2016) [PBI BIOS](http://atari8.co.uk/firmware/) supports higher baudrates, up to 56700 bps.**
 
 ## Downloads
 
