@@ -31,7 +31,7 @@ but you can build your own following [this simple diagram](http://atarionline.pl
 **U1MB with latest (September 2016) [PBI BIOS](http://atari8.co.uk/firmware/) supports higher baudrates, up to 56700 bps.**
 
 Perform pairing of your Android device with SIO2BT dongle and make sure that the name of your device is SIO2BTsomething,
-because AspeQt will connect to the first device which name starts with SIO2BT.
+because AspeQt will connect to the first device found which name starts with SIO2BT.
 
 Speed can be configured with [BTCONFIG](http://www.mr-atari.com/MyBIOS/BTCONFIG.XEX) by Mr Atari, or
 [BTCFG](http://atariage.com/forums/index.php?app=core&module=attach&section=attach&attach_id=468608) by FJC.
