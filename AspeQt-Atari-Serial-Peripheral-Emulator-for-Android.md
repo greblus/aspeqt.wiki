@@ -21,8 +21,6 @@ In this port I'm using slightly modified and absolutely great
 **SOFT command frame detection is a default handshake method when AspeQt is 
 started first time.**
 
-Previous version with ftd2xx Java driver is still available [here.](https://github.com/greblus/aspeqt/tree/ftd2xx)
-
 ##SIO2BT
 
 My favourite SIO2BT devices are available from [Marcin "The Montezuma" Sochacki](https://www.facebook.com/Sio2bt/)
@@ -69,7 +67,7 @@ This way all xex files, e.g. just downloaded from the internet will be loaded in
 
 ##SIO2BT:
 
-If your Android device has an BT adapter and API level >= 17 (Ice Cream Sandwitch or later) it'll work.
+If your Android device has an BT adapter and API level >= 15 (Ice Cream Sandwitch or later) it'll work.
 
 ## License (see license.txt file for more details)
 
