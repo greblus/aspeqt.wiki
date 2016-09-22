@@ -25,8 +25,8 @@ Previous version with ftd2xx Java driver is still available [here.](https://gith
 
 ##SIO2BT
 
-My favourite SIO2BT devices are available from [Marcin "The Montezuma" Sochacki](https://www.facebook.com/Sio2bt/).
-You can build your own following [this simple diagram](http://atarionline.pl/cn/data/upimages/bluetooth_03.jpg).
+My favourite SIO2BT devices are available from [Marcin "The Montezuma" Sochacki](https://www.facebook.com/Sio2bt/)
+but you can build your own following [this simple diagram](http://atarionline.pl/cn/data/upimages/bluetooth_03.jpg).
 
 Perform pairing of your Android device with SIO2BT dongle and make sure that the name of your device is SIO2BTsomething,
 because AspeQt will connect to the first device which name starts with SIO2BT.
