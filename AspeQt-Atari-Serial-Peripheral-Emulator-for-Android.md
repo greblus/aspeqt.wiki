@@ -69,7 +69,7 @@ This way all xex files, e.g. just downloaded from the internet will be loaded in
 
 ##SIO2BT:
 
-If your Android device has BT adapter and API level >= 17 (Ice Cream Sandwitch or later) it'll work ;).
+If your Android device has an BT adapter and API level >= 17 (Ice Cream Sandwitch or later) it'll work.
 
 ## License (see license.txt file for more details)
 
