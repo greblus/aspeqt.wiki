@@ -35,7 +35,7 @@ Speed can be configured with [BTCONFIG](http://www.mr-atari.com/MyBIOS/BTCONFIG.
 [BTCFG](http://atariage.com/forums/index.php?app=core&module=attach&section=attach&attach_id=468608) by FJC.
 SIO2BT requires a special loader or modified OS which will increase write ACK delay.
 
-**U1MB with latest (September 2016) [http://atari8.co.uk/firmware/](PBI BIOS) supports higher baudrates, up to 56700 bps.**
+**U1MB with latest (September 2016) [PBI BIOS](http://atari8.co.uk/firmware/) supports higher baudrates, up to 56700 bps.**
 
 ## Downloads
 
