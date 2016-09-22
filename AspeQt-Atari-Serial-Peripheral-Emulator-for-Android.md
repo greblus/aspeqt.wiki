@@ -11,7 +11,7 @@ majority of modern mobile devices.
   work with anything @19200bps and is also [behaving very nicely](https://greblus.files.wordpress.com/2016/09/sio2pc_speed_test.jpg) with non-standard 
   speeds and Pokey divisor set eg. to 0 or 1 (SOFT mode works faster).
 
-* Try it also with "use high speed executable loader" option turned on ;)
+* Try also binary files loading with the "use high speed executable loader" option turned on ;)
 
 ![AspeQt on Lenovo Tab2 A7](https://greblus.files.wordpress.com/2016/02/aspeqt.png?w=630)
 
