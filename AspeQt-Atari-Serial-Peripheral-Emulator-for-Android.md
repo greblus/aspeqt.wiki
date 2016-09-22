@@ -18,7 +18,7 @@ majority of modern mobile devices.
 In this port I'm using slightly modified and absolutely great 
 [usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) driver.
 
-**SOFT command frame detection is now set as default method when AspeQt is 
+**SOFT command frame detection is a default handshake method when AspeQt is 
 started first time.**
 
 Previous version with ftd2xx Java driver is still available [here.](https://github.com/greblus/aspeqt/tree/ftd2xx)
