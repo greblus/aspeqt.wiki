@@ -1,6 +1,11 @@
 
 AspeQt emulates Atari SIO peripherals when connected to an Atari 8-bit computer with 
 an SIO2PC cable. In that respect it's similar to programs like APE and Atari810. 
+It can work with two types of serial interfaces: SIO2PC-USB through an FTDI adapter 
+(full USB OTG support is required for it to work), or SIO2BT by means of an SIO2BT 
+dongle and this one should be supported by the majority of Android devices.
+
+##SIO2PC-USB 
 
 * Software command frame detection (SOFT - default handshake method) should 
   work with anything @19200bps and is also behaving very nicely with non-standard 
@@ -18,6 +23,18 @@ started first time.**
 
 Previous version with ftd2xx Java driver is still available [here.](https://github.com/greblus/aspeqt/tree/ftd2xx)
 
+##SIO2BT
+
+My favourite SIO2BT devices are available from [Marcin "The Montezuma" Sochacki](https://www.facebook.com/Sio2bt/).
+You can build your own following [this simple diagram](http://atarionline.pl/cn/data/upimages/bluetooth_03.jpg).
+Perform pairing of your Android device with SIO2BT dongle. Make sure that the name of your device is SIO2BTsomething,
+because AspeQt will connect to the first device which name starts with SIO2BT.
+
+Speed can be configured with [BTCONFIG](http://www.mr-atari.com/MyBIOS/BTCONFIG.XEX) by Mr Atari, or
+[BTCFG](http://atariage.com/forums/index.php?app=core&module=attach&section=attach&attach_id=468608) by FJC.
+SIO2BT requires a special loader or modified OS which will increase write ACK delay.
+U1MB with latest (September 2016) PBI BIOS supports higher baudrates, up to 56700 bps. 
+
 ## Downloads
 
 **AspeQt** is available through [Google Play Store](https://play.google.com/store/search?q=aspeqt).
@@ -28,15 +45,15 @@ All releases (including previous ones) are available [here](https://github.com/g
 ).**
 And of course all apk files which were uploaded to android/apk can be found in the repo (there is a "Browse Files" button which will show you a snapshot of the repository at a time of the particular commit).
 
-## What's necessary to use it:
+## What's necessary:
 
+## SIO2PC-USB:
 1. Android device with USB Host Support.
    Check USB Host Support with [this tool](https://play.google.com/store/apps/details?id=eu.chainfire.usbhostdiagnostics).
 2. OTG cable.
 3. Sio2PC-USB converter. I recommend [this one made by Lotharek](http://lotharek.pl/product.php?pid=98
 ). 
-4. AspeQt for Android should work on anything starting from 3.1. I've tested it on Lark FreeMe 8" Android 4.2.2 tablet, 
-   Kazam 345 & Kazam Tornado phones with KitKat 4.4, Lenovo Tab 2 A10-70L and Lenovo Tab 2 A7 tablets with Lollipop 5.0.1 
+4. AspeQt for Android requires minumum API >=17 which is 4.0.3 (Ice Cream Sandwich). I've tested it on Lark FreeMe 8" Android 4.2.2 tablet, Kazam 345 & Kazam Tornado phones with KitKat 4.4, Lenovo Tab 2 A10-70L and Lenovo Tab 2 A7 tablets with Lollipop 5.0.1. 
 5. **No root necessary.**
 6. **No drivers necessary**. [usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) java driver is in the package. 
 7. When you connect SIO2PC-USB to your Android device it'll automatically launch AspeQt. If you have SIO2PC-USB from Lotharek, select SOFT or DSR flow control method and set speed to 19200bps first, to see if it works at all. Feel free to experiment with higher speeds and Pokey divisors (HiSpeed OS, SDX or Qmeg is required for fast SIO routines). 
@@ -46,6 +63,10 @@ And of course all apk files which were uploaded to android/apk can be found in t
 https://github.com/greblus/aspeqt/tree/android/%24bootpic
 
 This way all xex files, e.g. just downloaded from the internet will be loaded in high speed using MyPicoDos' fast SIO routines. All you have to do is to boot your Atari from this folder. 
+
+##SIO2BT:
+
+If your device has BT adapter, Android with API >= 17 (Ice Cream Sandwitch) it'll work ;).
 
 ## License (see license.txt file for more details)
 
@@ -81,3 +102,4 @@ Wiktor Grebla: greblus@gmail.com
 
 ## SIO2PC-USB adapters:
 For SIO2PC-USB hardware purchase visit: www.lotharek.pl or:  http://www.atari8warez.com/
+For SIO2BT please refer to [SIO2BT ordering thread on AtariAge](http://atariage.com/forums/topic/241984-sio2bt-ordering-thread/) or build your own.
