@@ -31,7 +31,7 @@ but you can build your own following [this simple diagram](http://atarionline.pl
 Perform pairing of your Android device with SIO2BT dongle and make sure that the name of your device is SIO2BTsomething,
 because AspeQt will connect to the first device found which name starts with SIO2BT.
 
-On an unmodified Atari SIO2BT requires a [special loader](http://xxl.atari.pl/) or modified OS (with ACK timeout increased).
+On an unmodified Atari SIO2BT requires a [special loader](http://abbuc.de/~montezuma/SIO2BT.zip) or modified OS (with ACK timeout increased).
 
 Speed can be configured with [BTCONFIG](http://www.mr-atari.com/MyBIOS/BTCONFIG.XEX) by Mr Atari, or
 [BTCFG](http://atariage.com/forums/index.php?app=core&module=attach&section=attach&attach_id=468608) by FJC.
