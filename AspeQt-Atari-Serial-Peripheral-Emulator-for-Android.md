@@ -2,7 +2,7 @@
 AspeQt emulates Atari SIO peripherals and in that respect it's similar to programs 
 like APE and Atari810. On the Android it can work with two types of serial interfaces: 
 SIO2PC-USB through an FTDI adapter (full USB OTG support is required for it to work), 
-or SIO2BT by means of an SIO2BT dongle and this one should be supported by the 
+or SIO2BT by means of a SIO2BT dongle and this one should be supported by the 
 majority of modern mobile devices.
 
 ##SIO2PC-USB 
