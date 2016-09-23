@@ -28,8 +28,7 @@ but you can build your own following [this simple diagram](http://atarionline.pl
 
 **U1MB with latest (September 2016) [PBI BIOS](http://atari8.co.uk/firmware/) supports higher baudrates, up to 56700 bps and SIO2BT can work with an unmodified ATARI OS.**
 
-Perform pairing of your Android device with SIO2BT dongle and make sure that the name of your device is SIO2BTsomething,
-because AspeQt will connect to the first device found which name starts with SIO2BT.
+Perform pairing of your Android device with SIO2BT dongle and specify the name of your BT device in the Options window.
 
 On an unmodified Atari SIO2BT requires a [special loader](http://abbuc.de/~montezuma/SIO2BT.zip) or modified OS (with ACK timeout increased).
 
