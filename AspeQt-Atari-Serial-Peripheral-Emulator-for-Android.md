@@ -5,10 +5,10 @@ SIO2PC-USB through an FTDI adapter (full USB OTG support is required for it to w
 or SIO2BT by means of a SIO2BT dongle and this one should be supported by the 
 majority of modern mobile devices.
 
-##SIO2PC-USB 
+#SIO2PC-USB 
 
 * Software command frame detection (SOFT - default handshake method) should 
-  work with anything @19200bps and is also [behaving very nicely](https://greblus.files.wordpress.com/2016/09/sio2pc_speed_test.jpg) with non-standard 
+  work with anything @19200bps and is also behaving very nicely with non-standard 
   speeds and Pokey divisor set eg. to 0 or 1 (SOFT mode works faster).
 
 * Try also binary files loading with the "use high speed executable loader" option turned on ;)
@@ -21,7 +21,7 @@ In this port I'm using slightly modified and absolutely great
 **SOFT command frame detection is a default handshake method when AspeQt is 
 started first time.**
 
-##SIO2BT
+#SIO2BT
 
 My favourite SIO2BT devices are available from [Marcin "The Montezuma" Sochacki](https://www.facebook.com/Sio2bt/)
 but you can build your own following [this simple diagram](http://atarionline.pl/cn/data/upimages/bluetooth_03.jpg).
@@ -45,7 +45,7 @@ All releases (including previous ones) are available [here](https://github.com/g
 ).**
 And of course all apk files which were uploaded to android/apk can be found in the repo (there is a "Browse Files" button which will show you a snapshot of the repository at a time of the particular commit).
 
-## What's necessary:
+# What's necessary:
 
 ## SIO2PC-USB:
 1. Android device with USB Host Support.
@@ -53,7 +53,7 @@ And of course all apk files which were uploaded to android/apk can be found in t
 2. OTG cable.
 3. Sio2PC-USB converter. I recommend [this one made by Lotharek](http://lotharek.pl/product.php?pid=98
 ). 
-4. AspeQt for Android requires minimum API >=15 which is 4.0.3 (Ice Cream Sandwich). I've tested it on Lark FreeMe 8" Android 4.2.2 tablet, Kazam 345 & Kazam Tornado phones with KitKat 4.4, Lenovo Tab 2 A10-70L and Lenovo Tab 2 A7 tablets with Lollipop 5.0.1. 
+4. AspeQt for Android requires minimum API >=15 which is 4.0.3 (Ice Cream Sandwich). I've tested it on Lark FreeMe 8" Android 4.2.2 tablet, Kazam 345 & Kazam Tornado phones with KitKat 4.4, Lenovo Tab 2 A10-70L and Lenovo Tab 2 A7 tablets with Lollipop 5.0.1 and recently also LG X Power with Android 6.0.
 5. **No root necessary.**
 6. **No drivers necessary**. [usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) java driver is in the package. 
 7. When you connect SIO2PC-USB to your Android device it'll automatically launch AspeQt. If you have SIO2PC-USB from Lotharek, select SOFT or DSR flow control method and set speed to 19200bps first, to see if it works at all. Feel free to experiment with higher speeds and Pokey divisors (HiSpeed OS, SDX or Qmeg is required for fast SIO routines). 
@@ -64,11 +64,11 @@ https://github.com/greblus/aspeqt/tree/android/%24bootpic
 
 This way all xex files, e.g. just downloaded from the internet will be loaded in high speed using MyPicoDos' fast SIO routines. All you have to do is to boot your Atari from this folder. 
 
-##SIO2BT:
+#SIO2BT:
 
 If your Android device has an BT adapter and API level >= 15 (Ice Cream Sandwitch or later) it'll work.
 
-## License (see license.txt file for more details)
+# License (see license.txt file for more details)
 
 Original code up to version 0.6.0 Copyright 2009 by Fatih Aygün. 
 Updates since v0.6.0 Copyright 2012 by Ray Ataergin.
