@@ -5,7 +5,7 @@ SIO2PC-USB through an FTDI adapter (full USB OTG support is required for it to w
 or SIO2BT by means of a SIO2BT dongle and this one should be supported by the 
 majority of modern mobile devices.
 
-#SIO2PC-USB 
+# SIO2PC-USB 
 
 * Software command frame detection (SOFT - default handshake method) should 
   work with anything @19200bps and is also behaving very nicely with non-standard 
@@ -21,7 +21,7 @@ In this port I'm using slightly modified and absolutely great
 **SOFT command frame detection is a default handshake method when AspeQt is 
 started first time.**
 
-#SIO2BT
+# SIO2BT
 
 My favourite SIO2BT devices are available from [Marcin "The Montezuma" Sochacki](https://www.facebook.com/Sio2bt/)
 but you can build your own following [this simple diagram](http://atarionline.pl/cn/data/upimages/bluetooth_03.jpg).
@@ -35,7 +35,7 @@ On an unmodified Atari SIO2BT requires a [special loader](http://abbuc.de/~monte
 Speed can be configured with [BTCONFIG](http://www.mr-atari.com/MyBIOS/BTCONFIG.XEX) by Mr Atari, or
 [BTCFG](http://atariage.com/forums/index.php?app=core&module=attach&section=attach&attach_id=468608) by FJC.
 
-## Downloads
+# Downloads
 
 **AspeQt** is available through [Google Play Store](https://play.google.com/store/search?q=aspeqt).
 
@@ -47,7 +47,7 @@ And of course all apk files which were uploaded to android/apk can be found in t
 
 # What's necessary:
 
-## SIO2PC-USB:
+# SIO2PC-USB:
 1. Android device with USB Host Support.
    Check USB Host Support with [this tool](https://play.google.com/store/apps/details?id=eu.chainfire.usbhostdiagnostics).
 2. OTG cable.
@@ -64,7 +64,7 @@ https://github.com/greblus/aspeqt/tree/android/%24bootpic
 
 This way all xex files, e.g. just downloaded from the internet will be loaded in high speed using MyPicoDos' fast SIO routines. All you have to do is to boot your Atari from this folder. 
 
-#SIO2BT:
+# SIO2BT:
 
 If your Android device has an BT adapter and API level >= 15 (Ice Cream Sandwitch or later) it'll work.
 
