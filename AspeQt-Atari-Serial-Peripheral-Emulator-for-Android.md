@@ -26,7 +26,7 @@ started first time.**
 My favourite SIO2BT devices are available from [Marcin "The Montezuma" Sochacki](https://www.facebook.com/Sio2bt/)
 but you can build your own following [this simple diagram](http://atarionline.pl/cn/data/upimages/bluetooth_03.jpg).
 
-**U1MB with latest (September 2016) [PBI BIOS](http://atari8.co.uk/firmware/) supports higher baudrates, up to 56700 bps and SIO2BT can work with an unmodified ATARI OS.**
+**U1MB with latest (September 2016 or later) [PBI BIOS](http://atari8.co.uk/firmware/) supports higher baudrates, up to 56700 bps and SIO2BT can work with an unmodified ATARI OS.**
 
 Perform pairing of your Android device with SIO2BT dongle and specify the name of your BT device in the Options window.
 
