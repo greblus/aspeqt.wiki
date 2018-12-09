@@ -32,7 +32,7 @@ Perform pairing of your Android device with SIO2BT dongle and specify the name o
 
 On an unmodified Atari SIO2BT requires a [special loader](http://abbuc.de/~montezuma/SIO2BT.zip) or modified OS (with ACK timeout increased).
 
-Speed, name and pin settings can be configured with [BTCONFIG](http://www.mr-atari.com/MyBIOS/BTCONFIG.XEX) by Mr Atari, or
+Speed, name and pin settings can be configured with [BTCONFIG](http://www.mr-atari.com/Mr.Atari/SIO2BT/BTCONFIG.XEX) by Mr Atari, or
 [BTCFG](http://atariage.com/forums/index.php?app=core&module=attach&section=attach&attach_id=468608) by FJC.
 
 # Downloads
