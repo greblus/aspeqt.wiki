@@ -101,5 +101,5 @@ https://github.com/TheMontezuma/RespeQt
 Wiktor Grebla: greblus@gmail.com   
 
 ## Where to get the adapters:
-For SIO2PC-USB hardware purchase visit: www.lotharek.pl or:  http://www.atari8warez.com/  
+For SIO2PC-USB hardware purchase visit www.lotharek.pl or https://www.facebook.com/atari8warez/  
 For SIO2BT please refer to [SIO2BT ordering thread on AtariAge](http://atariage.com/forums/topic/241984-sio2bt-ordering-thread/) or build your own.
