@@ -51,7 +51,7 @@ And of course all apk files which were uploaded to android/apk can be found in t
 1. Android device with USB Host Support.
    Check USB Host Support with [this tool](https://play.google.com/store/apps/details?id=eu.chainfire.usbhostdiagnostics).
 2. OTG cable.
-3. Sio2PC-USB converter. I recommend [this one made by Lotharek](http://lotharek.pl/product.php?pid=98
+3. Sio2PC-USB converter. I recommend [this one made by Lotharek](https://lotharek.pl/productdetail.php?id=108
 ). 
 4. AspeQt for Android requires minimum API >=16 which is 4.1 (JellyBean). I've tested it on Lark FreeMe 8" Android 4.2.2 tablet, Kazam 345 & Kazam Tornado phones with KitKat 4.4, Lenovo Tab 2 A10-70L, Lenovo Tab 2 A7 tablets with Lollipop 5.0.1, LG X Power with Android 6.0, Lenovo Tab 4 10 tablet and Tanix TX3 mini TVBox with Android 7.
 5. **No root necessary.**
