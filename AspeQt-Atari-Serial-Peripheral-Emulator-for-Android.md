@@ -16,7 +16,7 @@ majority of modern mobile devices.
 ![AspeQt on Lenovo Tab2 A7](https://greblus.files.wordpress.com/2016/02/aspeqt.png?w=630)
 
 In this port I'm using slightly modified and absolutely great 
-![usb-serial-for-android] (https://github.com/greblus/usb-serial-for-android) driver.
+![usb-serial-for-android](https://github.com/greblus/usb-serial-for-android) driver.
 
 **SOFT command frame detection is a default handshake method when AspeQt is 
 started first time.**
